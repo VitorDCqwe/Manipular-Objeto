@@ -12,7 +12,7 @@ function setup() {
     video.size(550, 500);
     video.position(350, 200);
     canvas = createCanvas(550,550);
-    canvas.position(560, 150);
+    canvas.position(1000, 150);
     poseNet = ml5.poseNet(video, modelLoaded);
     poseNet.on('pose', gotPoses);   
 }
@@ -40,6 +40,5 @@ function draw() {
     fill('#009ef9ff')
     stroke('#009ef9ff');
     square(noseX, noseY, difference);
-
 }
 
